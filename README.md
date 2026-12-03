@@ -140,11 +140,5 @@ Attendance for schools and colleges, with separate dashboards for admins, teache
 
 ![](https://github-contributor-stats.vercel.app/api?username=Pratik7230&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pratik7230/Pratik7230/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pratik7230/Pratik7230/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Pratik7230/Pratik7230/output/github-snake-dark.svg" />
-</picture>
-
 ---
 [![](https://visitcount.itsvg.in/api?id=Pratik7230&icon=0&color=0)](https://visitcount.itsvg.in)
