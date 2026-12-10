@@ -103,12 +103,6 @@ Attendance for schools and colleges, with separate dashboards for admins, teache
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-
-
-</td>
-</tr>
 </table>
 
 <details>
@@ -138,7 +132,7 @@ Attendance for schools and colleges, with separate dashboards for admins, teache
 [![GitHub Streak](https://streak-stats-nextjs.patilpratik.in/api?user=pratik7230&theme=dark)](https://streak-stats-nextjs.patilpratik.in/api?user=pratik7230&theme=dark)<br/>
 ![](https://git-stats.patilpratik.in//api/top-langs/?username=Pratik7230&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-![](https://github-contributor-stats.vercel.app/api?username=Pratik7230&limit=5&theme=dark&combine_all_yearly_contributions=true)
+
 
 ---
 [![](https://visitcount.itsvg.in/api?id=Pratik7230&icon=0&color=0)](https://visitcount.itsvg.in)
